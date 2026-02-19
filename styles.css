@@ -1,7 +1,25 @@
 ﻿
 * { font-family: 'Plus Jakarta Sans', sans-serif; }
-html { scroll-behavior: smooth; }
-body { box-sizing: border-box; }
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: 96px;
+}
 
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(30px); }
