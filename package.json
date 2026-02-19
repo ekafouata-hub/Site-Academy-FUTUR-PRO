@@ -1,0 +1,16 @@
+{
+  "name": "futurpro-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page FUTUR PRO with AI assistant chat widget",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "nodemailer": "^6.9.16",
+    "openai": "^4.86.1"
+  }
+}
